@@ -51,6 +51,7 @@ fix(#123): correct the broken profile validation
 The profile form accepted an invalid phone number.
 
 Refactored the shared validator so registration can reuse it.
+
 Fixes #123
 ```
 
