@@ -16,7 +16,7 @@ appear in all capitals.
 
 ## Recommended baseline
 
-Websites, mobile apps, and web content that MavFi develops, commissions,
+Websites, web-based mobile apps, and web content that MavFi develops, commissions,
 publishes, operates, or provides MUST conform to [WCAG 2.2 Level AA][wcag22],
 whether for internal use or community use.
 
