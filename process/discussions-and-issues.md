@@ -21,6 +21,14 @@ Before creating a request, search existing discussions and issues for a
 match. Describe the goal or problem and relevant context without including
 passwords, tokens, private data, or other sensitive information.
 
+## Issue templates
+
+Organization-wide issue templates are available to guide reporters toward 
+providing relevant information for Bugs, Features, Tasks, and Research work. 
+See the [.github repository](https://github.com/MavFi-Foundation/.github/tree/main/ISSUE_TEMPLATE) 
+for the configured templates. Individual projects can adapt or extend these 
+templates to match their needs.
+
 ## From discussion to tracked work
 
 1. Explore the need and alternatives with interested participants.
