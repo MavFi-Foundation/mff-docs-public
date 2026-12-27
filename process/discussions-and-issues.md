@@ -23,11 +23,18 @@ passwords, tokens, private data, or other sensitive information.
 
 ## Issue templates
 
-Organization-wide issue templates are available to guide reporters toward 
-providing relevant information for Bugs, Features, Tasks, and Research work. 
-See the [.github repository](https://github.com/MavFi-Foundation/.github/tree/main/ISSUE_TEMPLATE) 
-for the configured templates. Individual projects can adapt or extend these 
-templates to match their needs.
+Organization-wide issue templates are available to guide reporters toward
+providing relevant information for Bugs, Features, Tasks, and Research work.
+See the [.github repository](https://github.com/MavFi-Foundation/.github/tree/main/.github/ISSUE_TEMPLATE)
+for the configured templates.
+
+Projects can customize their issue templates and chooser, including adding a
+link to their own Discussions when available. GitHub does not combine these
+with the organization defaults: a repository with valid issue templates or
+chooser configuration in its own `.github/ISSUE_TEMPLATE` folder does not
+use any files from the default folder. Include any desired shared templates
+and links in the project configuration. See GitHub's
+[default community health files guidance](https://docs.github.com/en/communities/setting-up-your-project-for-healthy-contributions/creating-a-default-community-health-file).
 
 ## From discussion to tracked work
 

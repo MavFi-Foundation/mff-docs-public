@@ -38,6 +38,8 @@ required by this draft.
 - [Work-item types](work-item-types.md)
 - [GitHub Projects](github-projects.md)
 - [Triage and labels](triage-and-labels.md)
+- [Security vulnerability reporting and response](security-reporting.md)
+- [Security scanning](security-scanning.md)
 - [Process decisions](decision-process.md)
 - [Work-item prompts](../templates/work-item-templates.md)
 

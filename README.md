@@ -37,6 +37,8 @@ policy or a promise that the corresponding GitHub features are available:
 - [Work-item types](process/work-item-types.md)
 - [GitHub Projects](process/github-projects.md)
 - [Triage and labels](process/triage-and-labels.md)
+- [Security vulnerability reporting and response](process/security-reporting.md)
+- [Security scanning](process/security-scanning.md)
 - [Process decisions](process/decision-process.md)
 - [Requirement language](process/requirement-language.md)
 - [Accessibility](process/accessibility.md)

@@ -68,6 +68,6 @@ permissions, limits, and the organization's actual configuration before
 implementing this vocabulary. 
 
 Organization-wide issue templates are configured in the 
-[.github repository](https://github.com/MavFi-Foundation/.github/tree/main/ISSUE_TEMPLATE) 
+[.github repository](https://github.com/MavFi-Foundation/.github/tree/main/.github/ISSUE_TEMPLATE)
 to support this vocabulary. Projects may customize templates as needed; check 
 the .github repository for the current baseline configuration.
