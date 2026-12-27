@@ -1,7 +1,9 @@
 # Work-item prompts
 
-**Status:** Optional draft prompts, not configured GitHub issue forms.
-Adapt them to the work and avoid requiring information that is not yet known.
+**Status:** Guidance for issue content. Organization-wide GitHub issue templates 
+are configured in [MavFi-Foundation/.github](https://github.com/MavFi-Foundation/.github/tree/main/ISSUE_TEMPLATE); 
+individual repositories can customize or override them as needed.
+Adapt templates to your project's work and avoid requiring information that is not yet known.
 Do not include secrets, personal data, or vulnerability details.
 
 ## Idea or support discussion

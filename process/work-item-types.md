@@ -45,9 +45,6 @@ decision, even when the answer is inconclusive.
   tracking helps. Escalation and removal are shared responsibilities; do
   not assume a dedicated Scrum Master is available.
 
-Whether either supporting concept should be a GitHub issue type is an open
-decision.
-
 ## Relationships and sizing
 
 An Epic may group Features or other work; a Feature may group User Stories
@@ -68,5 +65,9 @@ Issue types classify tracked work; labels add flexible context; Projects
 help organize and view work; relationships link related items. Types are not
 the same as issue templates or labels. Check current GitHub capabilities,
 permissions, limits, and the organization's actual configuration before
-implementing this vocabulary. Until configured, use the project's existing
-conventions rather than assuming these types exist.
+implementing this vocabulary. 
+
+Organization-wide issue templates are configured in the 
+[.github repository](https://github.com/MavFi-Foundation/.github/tree/main/ISSUE_TEMPLATE) 
+to support this vocabulary. Projects may customize templates as needed; check 
+the .github repository for the current baseline configuration.
