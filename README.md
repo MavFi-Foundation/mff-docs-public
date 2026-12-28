@@ -3,9 +3,10 @@
 This repository is intended to be the home for MavFi Foundation's public
 organization-wide development and contribution guidance.
 
-The Foundation is in an early stage. This documentation and the processes it
-describes are still being developed; the presence of a topic below does not
-mean that a policy, contribution channel, or program is already in place.
+The Foundation is in an early stage. Much of this documentation and the
+processes it describes are still being developed; the presence of a topic
+below does not mean that a policy, contribution channel, or program is
+already in place.
 
 ## Intended scope
 
@@ -27,6 +28,10 @@ of guidance and distinguish requirements from recommendations.
 
 - [About and history](organization/about-history.md)
 
+## Published guidance
+
+- [Coding guidelines](process/coding-guidelines.md)
+
 ## Draft process guidance
 
 The following documents describe a proposed starting point, not an adopted
@@ -43,7 +48,6 @@ policy or a promise that the corresponding GitHub features are available:
 - [Requirement language](process/requirement-language.md)
 - [Accessibility](process/accessibility.md)
 - [Work-item prompts](templates/work-item-templates.md)
-- [Draft contribution guide](CONTRIBUTING.md)
 
 Each project may adapt this guidance to its needs and available capacity.
 
@@ -52,7 +56,9 @@ Each project may adapt this guidance to its needs and available capacity.
 - The organization's [.github repository](https://github.com/MavFi-Foundation/.github)
   is the home for its GitHub profile and, when established, shared
   GitHub-recognized community files and templates. Those files can link to
-  detailed guidance here.
+  detailed guidance here. Its
+  [default contribution guide](https://github.com/MavFi-Foundation/.github/blob/main/CONTRIBUTING.md)
+  applies when a repository does not provide its own.
 - [Shared public Copilot instructions](https://github.com/MavFi-Foundation/.github/blob/main/.github/copilot-instructions.md)
   provide guidance for implementation and review. They are not automatically
   applied across repositories; see the
